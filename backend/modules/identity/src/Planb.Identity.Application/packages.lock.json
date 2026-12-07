@@ -15,24 +15,24 @@
       },
       "FluentValidation": {
         "type": "Direct",
-        "requested": "[12.1.1, )",
-        "resolved": "12.1.1",
-        "contentHash": "EPpkIe1yh1a0OXyC100oOA8WMbZvqUu5plwhvYcb7oSELfyUZzfxV48BLhvs3kKo4NwG7MGLNgy1RJiYtT8Dpw=="
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "DR3lFbdnKucaaj1/8zMNOACMz/64igzox1yVZSFVsLxYB5mxAB+wFP1WZ8fjwrZnbU1KA1DoMzHKYKxUfuZ4wQ=="
       },
       "FluentValidation.DependencyInjectionExtensions": {
         "type": "Direct",
-        "requested": "[12.1.1, )",
-        "resolved": "12.1.1",
-        "contentHash": "D0VXh4dtjjX2aQizuaa0g6R8X3U1JaVqJPfGCvLwZX9t/O2h7tkpbitbadQMfwcgSPdDbI2vDxuwRMv/Uf9dHA==",
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "QpKXgiO9E6wXCh19X2Musn8MZM0xt7KQt/QrD6GDBn3MCUfy8a+rkhCzrYJNCfoxTsTRQ7bpKP8T3geTnJNNeQ==",
         "dependencies": {
-          "FluentValidation": "12.1.1"
+          "FluentValidation": "12.2.0"
         }
       },
       "WolverineFx": {
         "type": "Direct",
-        "requested": "[5.41.0, )",
-        "resolved": "5.41.0",
-        "contentHash": "bOFNyk+q2uUOV5bgRNrRK78EjiV+BiM0W7/HSOubGlJ0rTpmyjxfYBApxPUMnLUMFJHebXEhYSfON71VxowNtA==",
+        "requested": "[5.41.1, )",
+        "resolved": "5.41.1",
+        "contentHash": "FHlBnASS5KEHV1Yt1uSSN8w+MqaFbhOib0JpgzDs7ZOQh2CwPjwIyAfVJ7xn0ti7bCHaPn/p9SLSLq+MRtROEg==",
         "dependencies": {
           "JasperFx": "1.31.0",
           "JasperFx.Events": "1.36.0",
@@ -306,10 +306,10 @@
         "type": "Project",
         "dependencies": {
           "Carter": "[10.0.0, )",
-          "FluentValidation": "[12.1.1, )",
-          "FluentValidation.DependencyInjectionExtensions": "[12.1.1, )",
+          "FluentValidation": "[12.2.0, )",
+          "FluentValidation.DependencyInjectionExtensions": "[12.2.0, )",
           "Planb.Academic.Domain": "[1.0.0, )",
-          "WolverineFx": "[5.41.0, )"
+          "WolverineFx": "[5.41.1, )"
         }
       },
       "planb.academic.domain": {
